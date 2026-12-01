@@ -15,7 +15,24 @@
 - Reconstruct Opus Zimbabwe comprehensively: public website, customer journeys and admin. The customer should immediately perceive a professional, established company with advanced design and creative ability, suitable for Zimbabwean and international clients, including US clients.
 - Communicate recognisable customer problems and relevant solutions through copy, real work, composition, interaction and purposeful animation. Establish credibility with verified work and facts. Do not invent clients, results, credentials, statistics or market-leading claims. Being considered the best web designers in Zimbabwe is an ambition, not an established factual claim.
 - Benchmark the quality of Orizon, Apple, Google and Microsoft. Earlier references also include 10Clouds, PayPal, Netflix and Coca-Cola. Study specific techniques; do not copy another brand or assemble an unrelated collection of effects.
-- Opus Zimbabwe remains the subject of this reconstruction. Deolume was previously proposed as a global .com name; its brand relationship and any name switch remain unresolved. Do not assume a standalone Deolume studio or rename the company.
+- Opus Zimbabwe remains the subject of this reconstruction. The user subsequently confirmed **deollen.com** as the international domain choice (exact spelling). This supersedes earlier Deolume/Deolume.com discussion. Domain ownership/availability has not been verified and registration is not complete. The presentation of the international brand and its relationship to Opus Zimbabwe still needs agreement; do not silently rename the existing company.
+
+### International structure, payments and market discussion — 1 December 2026
+
+Confirmed by the user:
+
+- The international domain choice is **deollen.com**. Registration must wait until another customer pays a yearly or monthly subscription. Do not register, purchase or redirect domains during discussion.
+- The local and international experiences should share the same design. Regional information, prices and payment options should be discoverable through search and understandable to visitors without unnecessarily dividing the customer experience. The final URL structure and a redirect of opuszim.co.zw are not approved.
+- The user reports that Pesepay international payments and Visa/Mastercard are already enabled and ready. Treat this as owner-reported status, not a newly verified settlement or a reason to rebuild payment processing. Stripe and PayPal remain unresolved hopes, not active payment options to advertise.
+- International phone numbers and related communications expansion are a later phase. Do not purchase virtual numbers or set up SMS/CNAM services based on the proposed checklist.
+- Choosing target markets and a sustainable customer/pricing model is a leading business priority. The user is considering a low-price offer around 30, potentially thousands of SMEs/individuals/informal businesses, versus larger corporate projects around 500 or 2000. Currency, billing interval, included scope, target volume and margins need confirmation. There is no evidence of guaranteed demand or 5000 guaranteed paying clients.
+
+Recommendations under discussion, **not implementation approval**:
+
+- Once a global domain is acquired and launch is approved, a single .com with stable crawlable regional URLs could share a design while presenting genuinely different regional terms/options. Correct hreflang, appropriate self-canonicals, discoverable links and a visible manual region switcher should be planned together. A .com is not an automatic ranking advantage or the only valid architecture.
+- Search engines choose results using multiple signals; do not promise a particular regional result to every searcher. Avoid forced IP-based redirects or hiding regional content behind cookies/JavaScript. Geographic detection may offer a dismissible suggestion, with every version directly accessible.
+- No domain migration or 301 has been performed. Preserve the current public site while domain funding, brand presentation, regional content and a migration plan are discussed. Keep any new preview/legacy archive appropriately private.
+- The assistant's recommended market model (still to be discussed) is to choose a defined primary customer segment and evaluate both scoped recurring services and larger custom projects using acquisition cost, delivery capacity, support load, churn and margins. Remittance percentages or a large target count do not establish paying demand.
 
 ### Visual requirements confirmed by the user
 
