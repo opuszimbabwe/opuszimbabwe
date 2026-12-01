@@ -19,6 +19,9 @@
 
 ### Visual requirements confirmed by the user
 
+- **Spaciousness is the leading visual concept**, reinforced explicitly by the user on 1 December. Give it priority when comparing design options rather than treating whitespace as incidental styling.
+- Use authentic official logos in the appropriate context. Preserve their intended colours, proportions and clear space. Do not substitute generic icons, redraw brand marks, force greyscale or recolour logos without agreement. Placement should accurately identify a provider, integration, client or partner; displaying a logo must not imply an unverified endorsement or relationship.
+- **Question-led collaboration is an explicit user preference:** the user said “question me always” repeatedly. Ask focused questions throughout page-by-page design discussion, especially about composition, spacing, logo placement, colour and motion. Present concrete alternatives and confirm understanding before treating a material visual choice as agreed. Do not interpret this as requiring repeated permission for routine reads, verification or documenting confirmed decisions.
 - Strongly spacious layouts: generous whitespace, clear grouping and large enough typography, imagery, controls and click targets. Spacing must remain intentional and responsive rather than becoming empty scroll distance.
 - Bold, predominantly rounded icons from a consistent visual family. Avoid thin, tiny or inconsistent icons. Exact typeface, icon library, spacing tokens and corner scale are not yet selected.
 - Original, distinctive composition and interaction. Avoid generic agency templates, generic AI-looking styling, placeholder copy and public implementation/debug residue.
