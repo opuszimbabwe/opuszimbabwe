@@ -1,0 +1,85 @@
+# Opus autonomous operations — proposal and research
+
+Status: discussion/proposal, 1 December 2026 (Africa/Harare). No infrastructure provisioned, no new accounts created, no paid services enabled, no messages sent and no application automation deployed by this work.
+
+## Confirmed owner vision
+
+- A J.A.R.V.I.S-inspired operational system for Opus Zimbabwe and eventually the international deollen.com brand, rather than a collection of manual chats.
+- The five-hour goal refers to the owner's personal attention/review per project or task, not five hours of elapsed machine work. The system should continue while the owner sleeps and the laptop is off. A universal five-hour bound is an objective to validate, not a public guarantee already demonstrated.
+- Broad automation of development, communications, administration and service delivery wherever technically feasible. Future areas include calls. Coordination with the owner remains possible for matters needing input.
+- The owner wants all projects/tasks automated by the end of 2026: **31 December 2026** is the requested target, not a verified achievable delivery promise. Establish a measured end-to-end website-build pilot first, then assess what is realistically ready by that date.
+- Website builds are approved as the first production-and-pricing framework to develop. Current page-by-page reconstruction discussions and approval requirements still apply; this does not authorize rebuilding or publishing the live site now.
+- Prefer zero ongoing cost and a cloud-hosted system; multiple legitimate providers are acceptable. Low one-time/annual costs may be considered only after research and an actual budget decision. Earlier dollar figures were examples, not payment authorization. No domain purchase or telecom expansion is implied.
+
+## Proposed system
+
+```mermaid
+flowchart TD
+  A[Customer brief and agreed business rules] --> B[Coordinator and durable job state]
+  B --> C[Development and design workers]
+  B --> D[Customer communications workers]
+  C --> E[Independent verification and visual checks]
+  E --> F[Private preview and delivery evidence]
+  F --> G[Release under agreed authority]
+  G --> H[Monitoring and ongoing support]
+  D --> B
+  H --> B
+  E --> I[Exceptions needing clarification]
+  I --> B
+```
+
+One durable project record should contain the approved scope, brand/design decisions, customer instructions, decisions, changed files, tests, previews, costs, messages and job state. Do not make independent chat histories the source of truth.
+
+Proposed responsibilities:
+
+- Coordinator: scope, dependencies, dispatch, retries, budgets, progress and exception routing.
+- Development/design: specification, implementation, original brand-grounded compositions, builds and fixes. Separate customer workspaces and branches.
+- Verification: functional tests, visual checks, responsiveness, accessibility, broken links and comparison with agreed acceptance criteria. Successful tests cannot prove subjective design preference; use approved examples and record human feedback.
+- Customer communications: WhatsApp/email intake, context, truthful progress and support. Future calls require separate research. Sending and commitments must follow owner-defined authority, identity, consent/window requirements and customer context.
+- Operations: deployments, rollback, monitoring, database/file backups, restoration checks and support records.
+
+Teach the owner’s preferences initially through versioned runbooks, approved/rejected examples, structured project briefs, explicit business rules and retrieval of relevant decisions. Fine-tuning is not a substitute for access, tools, tests or current project state and is not a prerequisite for the first pilot. It can be evaluated later using appropriate, consented data and measurable benefit.
+
+## Cloud roles and verified limits
+
+These are official published limits checked on 1 December 2026, not confirmed allocations for the owner's accounts. Plan details can change. Provider terms and actual account limits must be verified before use.
+
+| Component | Candidate and role | Verified constraints |
+| --- | --- | --- |
+| Coordinator/API | Existing Cloudflare account, Workers | Free Workers: 100,000 requests/day and 10 ms CPU per invocation. This is not a general-purpose Linux build server. |
+| Durable workflow | Cloudflare Workflows | Available on Free; published allowances include 3,000 steps/day, 1 GB-month state storage, and request allowance shared with Workers. CPU restrictions still apply. |
+| AI inference | Groq API | Free limits are model- and organization-specific across requests and tokens. 429 responses require appropriate backoff. No unlimited continuous generation is established. |
+| Additional AI option | Cloudflare Workers AI | 10,000 neurons/day free; some models require paid billing. Units are not equivalent to a guaranteed number of coding jobs. |
+| Shell/build runner | Oracle Always Free VM, if obtainable and appropriate | Always Free CPU instances exist; regional capacity can be unavailable and idle instances may be reclaimed. Actual account/provisioning availability is unknown. Not a guaranteed free GPU or permanent server. |
+| Repository verification | GitHub Actions | Suitable for supported bounded builds/tests with account-specific usage/storage limits. GitHub-hosted jobs have a six-hour maximum. Do not use as an unrestricted always-on hosting substitute. |
+| Browser checks | Cloudflare Browser Run, or a separately available runner | Cloudflare free browser time: ten minutes/day. This is too small to assume extensive continuous browser review. A VM/CI runner must be separately evaluated for additional supported testing. |
+| Email | Existing provider integration, with Resend as a candidate | Resend publishes a Free daily sending cap of 100. Receiving, inbox features, domains, quotas and current account support require separate checks. This does not connect the owner’s Zoho mailbox automatically. |
+
+Sources:
+
+- https://developers.cloudflare.com/workers/platform/limits/
+- https://developers.cloudflare.com/workflows/reference/pricing/
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- https://console.groq.com/docs/rate-limits
+- https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm
+- https://docs.github.com/en/actions/reference/limits
+- https://developers.cloudflare.com/browser-rendering/platform/pricing/
+- https://resend.com/pricing
+
+Existing ChatGPT/Claude subscriptions must not be budgeted as unlimited API capacity. API billing and consumer/coding subscription capabilities differ; verify the actual product's supported automation, authentication and limits. No subscription was purchased or connected.
+
+## Feasibility boundary
+
+A low-volume free prototype is plausible using existing eligible free allowances, a durable coordinator and available execution resources. There is no verified zero-cost combination that guarantees unrestricted premium-model reasoning, unlimited browser work, all services, production availability and exact preferred results with no exceptions. Additional providers require explicit routing, compatibility, state and error handling; adding accounts does not by itself create a coherent system.
+
+When a budget or quota is reached, the proposed zero-cost mode should retain job state and pause/reschedule rather than silently incur fees. The owner still needs to choose the actual spending ceiling. Tasks requiring clarification should preserve context and identify the smallest concrete decision needed.
+
+Before expanding, measure the pilot: personal review minutes, completed scope, revisions, pass/fail checks, defects, rework, elapsed time, provider consumption and actual cost. Preparing the initial brand/process library and building the automation platform itself are distinct from the later steady-state per-project target.
+
+## Next decisions
+
+1. Is an eligible existing always-on cloud server/Oracle account available, or are we starting from new accounts?
+2. Should the initial prototype have a strict $0 spending ceiling and pause at exhausted allowances?
+3. Which website type should be the first complete pilot: business brochure site, NGO/church announcement site, or online store?
+
+No source-model choice, cloud topology, account entitlement, paid budget, autonomous sending/release policy, completion date guarantee or exact five-hour service promise has been approved by this proposal.

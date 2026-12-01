@@ -66,8 +66,16 @@ Recommendations under discussion, **not implementation approval**:
 
 - The owner clarified that the existing care arrangement was discussed on WhatsApp and currently centres on publishing supplied flyers/announcements and documenting completed work in reports, including hosting logs. Treat this as the owner's description of the current service; the assistant has not independently verified private correspondence, reports or contractual completeness. Do not continue questioning its fairness or propose billing remedies unless requested. Customer-specific fees and correspondence remain outside public Git.
 - The four work categories above are now approved in principle. This is not approval of particular prices, time allowances, warranty periods or retroactive contract changes.
-- The owner wants a major reduction in time spent per customer, targeting approximately **five hours**, supported by extensive AI automation and an end to repeated internal changes of design preference. Whether this means personal active oversight or total elapsed delivery time, and whether it applies per project or per recurring period, remains unanswered. Do not assume the target applies uniformly to every service or promise it publicly.
+- The owner clarified the approximately **five-hour target as personal attention/review per project or task**, not total elapsed machine time. The system should continue in the cloud with the owner asleep and laptop off. This is an ambitious operating target, not a universal performance guarantee already demonstrated. Initial platform creation and preference discovery should not be confused with steady-state delivery.
 - Recommendation still to discuss: standardise intake, specification, reusable engineering, deployment and verification; agree a visual direction and acceptance criteria early; measure time and exceptions; retain original service-specific design work. Complex scope, external dependencies and required testing may need distinct estimates or phases. No universal delivery guarantee or new automation has been implemented.
+
+### Autonomous operations vision — 1 December 2026
+
+- The owner wants a J.A.R.V.I.S-inspired cloud system for Opus Zimbabwe and eventually deollen.com, with coordinated development, communications and operational capabilities, and later calls. Broad automation is a confirmed goal; no particular architecture or autonomous release/sending authority has yet been agreed.
+- The owner requested automation of every project/task before year end, meaning **31 December 2026** in this discussion. Record this as the requested target, not an achievable date guarantee. Website builds are now approved as the first production/pricing framework to develop.
+- Prefer free operation with the laptop off; multiple legitimate providers are acceptable. Small one-time/annual costs were examples for research, not authorization to spend. Actual account availability, compute/model quotas and the hard budget remain to be established.
+- See [OPUS-AUTONOMY-PROPOSAL.md](docs/OPUS-AUTONOMY-PROPOSAL.md) for the proposed roles, initial official-provider research, verified published free limits, feasibility boundaries and next questions. Existing subscriptions are not evidence of unlimited API access.
+- Confirmed activities in this turn: read official public documentation and update GitHub documentation. No cloud resources/accounts were provisioned, providers connected, paid services enabled, client messages sent or application automation deployed.
 
 ### Visual requirements confirmed by the user
 
