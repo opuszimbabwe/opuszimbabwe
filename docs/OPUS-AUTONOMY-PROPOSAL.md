@@ -103,3 +103,11 @@ The owner approved internal flyer-source deletion seven days after final approva
 WhatsApp is the primary channel. Evaluate supported cloud-client and Business Platform routes against the same measurable intake, voice/image handling, response and delivery checks. The owner requests a ten-minute response window and self-correction/cross-checking. Define the timing boundary before calling that target tested. Multi-provider AI inference is one candidate for resilience, not a substitute for durable message capture, sessions, network connectivity, task state and provider delivery confirmation.
 
 The latest conversation remains architectural discussion, not authority to connect an account, install applications, send messages, purchase subscriptions or begin implementation. Required next decisions: first useful response versus completed work; permitted automated quotes/commitments under future approved pricing; communication languages and voice-note scope. Two AI opinions agreeing do not replace actual business evidence or passing acceptance checks.
+
+## Clarification: response time, recovery and delegated quotations
+
+The normal response target is approximately **ten seconds**. The previous ten-minute description referred to resilient recovery after failures. Persistent recovery must preserve task state, diagnose faults, apply appropriate backoff and reconcile uncertain sends before retrying; it must not become a duplicate-message loop or an attempt to bypass provider limits. Natural typing does not guarantee account safety.
+
+The owner approved automatic quotations and acceptance of work **within future approved pricing/service rules**. Prices, discount/margin floors, commitment limits and exception permissions are not yet set. English and voice-note transcription are initial requirements. Politely encourage text/clear audio while accommodating intelligible voice notes and asking about uncertain critical details.
+
+The desired learning system should improve from approved work, feedback and test evidence, with rare owner escalation. Independent reviewers should check evidence and business rules. Company-rule change permissions, actual phone-call versus alert escalation, and what happens while the owner is unavailable remain open. No such functionality has been installed or implemented.
