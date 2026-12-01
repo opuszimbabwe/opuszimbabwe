@@ -141,6 +141,15 @@ Next financial questions: objective small/big criteria, larger-client deposit pe
 - The owner accepted the recommended unanswered-quotation follow-up sequence: first on the next business day, second three business days after the first, then stop if still unanswered. Selected route's permissions/template/service-window requirements, quiet hours and exact calendar/time-zone rules remain to be established. Stop or update follow-ups after a response, payment, decline or opt-out. No messages have been scheduled or sent.
 - Next questions concern preview identity verification, finished versus editable file requests and full prepayment of third-party costs. No new price classification, preview system, payment policy deployment, source deletion or spending has been implemented.
 
+### Latest preview clarification and discovery pause — 1 December 2026
+
+- **The owner said the questions are sufficient for now. Stop broad/repeated discovery questions and consolidate the agreed plan.** Continue to respect the prior page-by-page design process; ask later only where a material choice actually blocks the relevant authorised work. Do not interpret this as permission to choose financial/irreversible actions silently.
+- Website previews should initially use **time-limited links**, without OTP/viewer checks. Identity/“who opened” access is a future enhancement. This supersedes earlier discussion of one-time website access and OTP. No expiry duration has been selected.
+- The earlier file/link discussion mixed services: websites normally receive preview links and no default source-file handover; **image/video previews should use native WhatsApp View Once**, where the chosen supported route offers it. Verify actual support; do not claim it is implemented or silently substitute an ordinary downloadable unpaid file. Flyer customer exports remain print-ready PDF and social image after payment; the PDF itself is not View Once media. Editable working files remain internal by default.
+- The owner confirmed full advance payment for domain registrations and other third-party purchases, regardless of customer size. No live purchase is authorised by that policy discussion.
+- See [OPUS-OPERATING-BLUEPRINT.md](docs/OPUS-OPERATING-BLUEPRINT.md) for the consolidated baseline, approved versus open rules, latest preview distinctions and proposed work sequence. Read this latest clarification before treating older preview questions as current requirements.
+- Documentation only: no software installed, resources provisioned, client messages sent, sources deleted, payments taken or production changes deployed.
+
 ### Visual requirements confirmed by the user
 
 - **Spaciousness is the leading visual concept**, reinforced explicitly by the user on 1 December. Give it priority when comparing design options rather than treating whitespace as incidental styling.

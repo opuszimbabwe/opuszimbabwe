@@ -127,3 +127,7 @@ Larger-company deposits are 50%; small-company jobs should be paid before final 
 The owner wants a pre-payment preview with one-time access by the intended customer. Do not equate this with deleting the underlying artwork or consuming a token on the first HTTP request. Design identity/session checks and exclude WhatsApp preview/scanner activity; screenshot prevention cannot be guaranteed. Preview expiry and seven-day source cleanup are separate policies.
 
 The accepted quotation follow-up cadence is next business day, then three business days after the first follow-up, then stop without a response. Quiet hours, service-window/template handling and actual account readiness remain unresolved. Customer tone may inform a clarifying question about trust/budget, not an invented wealth classification. Nothing was implemented or sent.
+
+## Latest clarification and consolidated baseline
+
+Read [OPUS-OPERATING-BLUEPRINT.md](OPUS-OPERATING-BLUEPRINT.md) before implementing earlier preview suggestions. Website previews are initially time-based without identity/OTP checks; viewer-specific access is future work. Images/videos should use native WhatsApp View Once previews where supported. Final paid exports and internal editable sources are distinct. Third-party purchases require full prepayment. The owner asked to stop broad discovery questions now and consolidate the plan; no implementation or spending has begun.
