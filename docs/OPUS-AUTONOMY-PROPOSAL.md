@@ -11,6 +11,18 @@ Status: discussion/proposal, 1 December 2026 (Africa/Harare). No infrastructure 
 - Website builds are approved as the first production-and-pricing framework to develop. Current page-by-page reconstruction discussions and approval requirements still apply; this does not authorize rebuilding or publishing the live site now.
 - Prefer zero ongoing cost and a cloud-hosted system; multiple legitimate providers are acceptable. Low one-time/annual costs may be considered only after research and an actual budget decision. Earlier dollar figures were examples, not payment authorization. No domain purchase or telecom expansion is implied.
 
+## Subsequent clarification: installed agents and immediate production priorities
+
+The owner explicitly wants cloud-installed agents operating on a full OS and prefers supported subscription authentication where possible. This is an available route to investigate, rather than requiring every intelligence call to use a separately billed API key. Codex supports ChatGPT sign-in and remote/headless login; Claude Code supports eligible subscription sign-in. Confirm actual plan limits and operational compatibility. Local models are another possible route, with compute and quality constraints. No setup has been performed.
+
+Official authentication references:
+- https://developers.openai.com/codex/auth/
+- https://code.claude.com/docs/en/authentication
+
+Daily production priorities are real flyer design and video production using real assets/editing software. Evaluate a cloud desktop and supported installed agents plus suitable tools such as Inkscape/GIMP, FFmpeg, Blender or a video editor; source-asset availability, editable output formats, licensing, hardware and quality criteria remain to be discussed. This list is exploratory, not an approved or installed toolchain. Website customer priority is online stores, brochure sites, then NGO/church sites.
+
+Every business feature needs functional verification beyond its appearance. See [domain registration findings](DOMAIN-REGISTRATION-VERIFICATION.md) for the first concrete example, including separate customer/supplier payments, possible purchase side effects during polling and unresolved live billing/renewal behaviour.
+
 ## Proposed system
 
 ```mermaid
