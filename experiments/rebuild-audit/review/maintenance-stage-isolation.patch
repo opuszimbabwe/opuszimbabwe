@@ -1,0 +1,69 @@
+diff --git a/functions/api/maintenance/tick.ts b/functions/api/maintenance/tick.ts
+index 7268dc4..d26c954 100644
+--- a/functions/api/maintenance/tick.ts
++++ b/functions/api/maintenance/tick.ts
+@@ -11,5 +11,20 @@ export const onRequestPost:PagesHandler=async c=>{
+  const supplied=c.request.headers.get('authorization')||'';
+  const key=c.env.MAINTENANCE_CRON_SECRET;
+  if(!key||await hash(supplied)!==await hash(`Bearer ${key}`))return json({error:'Unauthorized'},401,{'cache-control':'no-store'});
+- try{await processPaymentAdminNotifications(c.env);const care=await runCare(c.env);await monitorClients(c.env);await reconcileOrders(c.env);const documents=await processDocumentJob(c.env);await dispatchDueWhatsApp(c.env);await pruneAudit(c.env);return json({care,documents},200,{'cache-control':'no-store'});}catch{return json({error:'Maintenance check did not complete.'},503,{'cache-control':'no-store'});}
++ // Each bounded stage owns its retries/financial guards. One subsystem's
++ // failure must not prevent independent reconciliation or delivery work.
++ const failedStages:string[]=[];
++ const stage=async<T>(name:string,work:()=>Promise<T>):Promise<T|null>=>{
++  try{return await work();}catch{failedStages.push(name);return null;}
++ };
++ await stage('payment_admin_notifications',()=>processPaymentAdminNotifications(c.env));
++ const care=await stage('care',()=>runCare(c.env));
++ await stage('client_monitoring',()=>monitorClients(c.env));
++ await stage('order_reconciliation',()=>reconcileOrders(c.env));
++ const documents=await stage('document_jobs',()=>processDocumentJob(c.env));
++ await stage('whatsapp_dispatch',()=>dispatchDueWhatsApp(c.env));
++ await stage('audit_pruning',()=>pruneAudit(c.env));
++ return failedStages.length
++  ? json({error:'Maintenance check did not complete.',failed_stages:failedStages,care,documents},503,{'cache-control':'no-store'})
++  : json({care,documents},200,{'cache-control':'no-store'});
+ };
+diff --git a/scripts/test-maintenance-stage-isolation.cjs b/scripts/test-maintenance-stage-isolation.cjs
+new file mode 100644
+index 0000000..7c9fe74
+--- /dev/null
++++ b/scripts/test-maintenance-stage-isolation.cjs
+@@ -0,0 +1,37 @@
++// Isolated orchestration regression. Operational stages are replaced by bounded
++// fakes; actual handler auth/hash/JSON helpers are bundled. No provider requests,
++// real DB, migration, scheduler invocation, message or payment is made.
++const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),esbuild=require('esbuild');
++const root=path.resolve(__dirname,'..'),entry=path.join(root,'functions/api/maintenance/tick.ts');
++const sourceArg=process.argv.indexOf('--source');
++const source=sourceArg>=0?path.resolve(process.argv[sourceArg+1]):entry;
++const stages=[['../../_lib/payment-notifications','processPaymentAdminNotifications','payment_admin_notifications'],['../../_lib/care','runCare','care'],['../../_lib/client-care','monitorClients','client_monitoring'],['../../_lib/operations','reconcileOrders','order_reconciliation'],['../../_lib/operations','processDocumentJob','document_jobs'],['../../_lib/whatsapp','dispatchDueWhatsApp','whatsapp_dispatch'],['../../_lib/whatsapp-audit','pruneAudit','audit_pruning']];
++const order=stages.map(s=>s[2]),outDir=fs.mkdtempSync(path.join(os.tmpdir(),'opus-maintenance-isolation-'));
++(async()=>{
++ let passed=0,failed=0;const results=[];
++ try{
++  await esbuild.build({stdin:{contents:fs.readFileSync(source,'utf8'),resolveDir:path.dirname(entry),sourcefile:entry,loader:'ts'},outfile:path.join(outDir,'tick.cjs'),bundle:true,platform:'node',format:'cjs',logLevel:'silent',plugins:[{name:'replace-tick-stage-boundaries',setup(build){
++   build.onResolve({filter:/^\.\.\/\.\.\/_lib\//},args=>{
++    if(args.importer===entry&&stages.some(s=>s[0]===args.path))return{path:args.path,namespace:'maintenance-fake-stage'};
++   });
++   build.onLoad({filter:/.*/,namespace:'maintenance-fake-stage'},args=>({loader:'js',contents:stages.filter(s=>s[0]===args.path).map(s=>`export async function ${s[1]}(){const h=globalThis.__opusMaintenanceTest;h.calls.push(${JSON.stringify(s[2])});if(h.failures.has(${JSON.stringify(s[2])}))throw new Error('Synthetic private provider detail must not leak');return h.values[${JSON.stringify(s[2])}];}`).join('\n')}));
++  }}]});
++  const handler=require(path.join(outDir,'tick.cjs')).onRequestPost;
++  global.fetch=async()=>{throw Error('External requests forbidden in maintenance orchestration test')};
++  const call=async({secret='fixture-secret',authorization='Bearer fixture-secret',failures=[]}={})=>{
++   const h=global.__opusMaintenanceTest={calls:[],failures:new Set(failures),values:{care:{checked:4,failed:0},document_jobs:{processed:1}}};
++   const response=await handler({env:{MAINTENANCE_CRON_SECRET:secret},request:new Request('https://opuszim.co.zw/api/maintenance/tick',{method:'POST',headers:{authorization}})});
++   return{response,body:await response.json(),calls:h.calls};
++  };
++  const test=async(name,work)=>{try{await work();passed++;results.push({name,status:'PASS'});}catch(e){failed++;results.push({name,status:'FAIL',message:e.message});}};
++  await test('missing maintenance secret prevents every stage',async()=>{const r=await call({secret:''});assert.equal(r.response.status,401);assert.deepEqual(r.calls,[])});
++  await test('wrong maintenance bearer prevents every stage',async()=>{const r=await call({authorization:'Bearer wrong'});assert.equal(r.response.status,401);assert.deepEqual(r.calls,[])});
++  await test('healthy tick preserves order, count and existing response schema',async()=>{const r=await call();assert.equal(r.response.status,200);assert.deepEqual(r.calls,order);assert.deepEqual(r.body,{care:{checked:4,failed:0},documents:{processed:1}});assert.equal(r.response.headers.get('cache-control'),'no-store')});
++  for(const failing of order)await test(`${failing} failure does not suppress other stages`,async()=>{
++   const r=await call({failures:[failing]});assert.equal(r.response.status,503);assert.deepEqual(r.calls,order,'Each original stage must execute exactly once, in the same order');assert.deepEqual(r.body.failed_stages,[failing]);assert.deepEqual(r.body.care,failing==='care'?null:{checked:4,failed:0});assert.deepEqual(r.body.documents,failing==='document_jobs'?null:{processed:1});assert.ok(!JSON.stringify(r.body).includes('private provider detail'));assert.equal(r.response.headers.get('cache-control'),'no-store');
++  });
++  await test('multiple failures report fixed ordered labels and retain independent outcomes',async()=>{const r=await call({failures:['care','order_reconciliation']});assert.equal(r.response.status,503);assert.deepEqual(r.calls,order);assert.deepEqual(r.body.failed_stages,['care','order_reconciliation']);assert.equal(r.body.care,null);assert.deepEqual(r.body.documents,{processed:1})});
++  console.log(JSON.stringify({source,passed,failed,results},null,2));
++  if(failed)process.exitCode=1;
++ }finally{delete global.__opusMaintenanceTest;fs.rmSync(outDir,{recursive:true,force:true});}
++})().catch(e=>{console.error(e);process.exitCode=1});

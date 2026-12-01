@@ -1,0 +1,656 @@
+{
+  "sourceCommit": "4b5da79",
+  "basis": "Repository source, not an authenticated live-admin walkthrough.",
+  "sections": [
+    {
+      "id": "hero",
+      "label": "Home Hero Design",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 839
+    },
+    {
+      "id": "home",
+      "label": "Homepage Sections",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 840
+    },
+    {
+      "id": "payments",
+      "label": "Local Payments",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 841
+    },
+    {
+      "id": "partners",
+      "label": "Trusted Partners",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 842
+    },
+    {
+      "id": "process",
+      "label": "How It Works & Why Us",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 843
+    },
+    {
+      "id": "transactions",
+      "label": "Customer Payments",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 848
+    },
+    {
+      "id": "domains",
+      "label": "Domains & Pricing",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 848
+    },
+    {
+      "id": "care",
+      "label": "Project Care & Reports",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 850
+    },
+    {
+      "id": "clientcare",
+      "label": "Customer Care & Automation",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 850
+    },
+    {
+      "id": "services",
+      "label": "Services (6 Cards)",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 854
+    },
+    {
+      "id": "servicepages",
+      "label": "Service Page Content",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 855
+    },
+    {
+      "id": "projects",
+      "label": "Live Work (Projects)",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 856
+    },
+    {
+      "id": "pricing",
+      "label": "Pricing & Price Ranges",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 857
+    },
+    {
+      "id": "faq",
+      "label": "FAQs (Home & Page)",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 858
+    },
+    {
+      "id": "brand",
+      "label": "Brand, Icons & Contact",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 863
+    }
+  ],
+  "heroControls": [
+    {
+      "kind": "select",
+      "key": "layout",
+      "label": "Hero layout",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 32
+    },
+    {
+      "kind": "select",
+      "key": "text_align",
+      "label": "Text alignment",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 33
+    },
+    {
+      "kind": "select",
+      "key": "text_position",
+      "label": "Text position",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 34
+    },
+    {
+      "kind": "select",
+      "key": "vertical_align",
+      "label": "Vertical position",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 35
+    },
+    {
+      "kind": "Toggle",
+      "label": "Use reference responsive gutters",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 36
+    },
+    {
+      "kind": "range",
+      "key": "edge_spacing",
+      "label": "Custom edge-to-content spacing (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 37
+    },
+    {
+      "kind": "range",
+      "key": "frame_width",
+      "label": "Maximum content width (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 38
+    },
+    {
+      "kind": "range",
+      "key": "text_width",
+      "label": "Text column maximum width (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 39
+    },
+    {
+      "kind": "range",
+      "key": "min_height",
+      "label": "Minimum hero height (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 40
+    },
+    {
+      "kind": "range",
+      "key": "padding_top",
+      "label": "Top content padding (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 41
+    },
+    {
+      "kind": "range",
+      "key": "padding_bottom",
+      "label": "Bottom content padding (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 42
+    },
+    {
+      "kind": "range",
+      "key": "card_inset",
+      "label": "Card distance from page edge (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 43
+    },
+    {
+      "kind": "select",
+      "key": "corner_mode",
+      "label": "Hero corner style",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 44
+    },
+    {
+      "kind": "range",
+      "key": "border_radius",
+      "label": "Card corner radius (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 45
+    },
+    {
+      "kind": "range",
+      "key": "top_left_radius",
+      "label": "Top left hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "range",
+      "key": "top_right_radius",
+      "label": "Top right hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "range",
+      "key": "bottom_left_radius",
+      "label": "Bottom left hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "range",
+      "key": "bottom_right_radius",
+      "label": "Bottom right hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "select",
+      "key": "headline_mode",
+      "label": "Headline style",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 49
+    },
+    {
+      "kind": "Text",
+      "label": "Eyebrow",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 50
+    },
+    {
+      "kind": "Text",
+      "label": "Headline override",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 51
+    },
+    {
+      "kind": "Toggle",
+      "label": "Show headline emphasis",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 52
+    },
+    {
+      "kind": "Text",
+      "label": "Headline emphasis override",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 53
+    },
+    {
+      "kind": "Text",
+      "label": "Fixed description override",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 54
+    },
+    {
+      "kind": "range",
+      "key": "heading_size",
+      "label": "Desktop headline size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 55
+    },
+    {
+      "kind": "range",
+      "key": "heading_mobile_size",
+      "label": "Phone headline size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 55
+    },
+    {
+      "kind": "select",
+      "key": "heading_weight",
+      "label": "Poppins headline weight",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 56
+    },
+    {
+      "kind": "range",
+      "key": "body_size",
+      "label": "Desktop description size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 57
+    },
+    {
+      "kind": "range",
+      "key": "body_mobile_size",
+      "label": "Phone description size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 57
+    },
+    {
+      "kind": "color",
+      "key": "heading_color",
+      "label": "Headline colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 58
+    },
+    {
+      "kind": "color",
+      "key": "accent_color",
+      "label": "Headline emphasis colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 58
+    },
+    {
+      "kind": "color",
+      "key": "body_color",
+      "label": "Description colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 58
+    },
+    {
+      "kind": "Text",
+      "label": "Primary button label",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 59
+    },
+    {
+      "kind": "Text",
+      "label": "Primary button URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 60
+    },
+    {
+      "kind": "color",
+      "key": "button_color",
+      "label": "Primary button background",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 61
+    },
+    {
+      "kind": "color",
+      "key": "button_text_color",
+      "label": "Primary button text colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 61
+    },
+    {
+      "kind": "select",
+      "key": "secondary_action",
+      "label": "Secondary button action",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 62
+    },
+    {
+      "kind": "Text",
+      "label": "Secondary button label",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 63
+    },
+    {
+      "kind": "Text",
+      "label": "Secondary button URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 64
+    },
+    {
+      "kind": "select",
+      "key": "background_rotation",
+      "label": "Background image motion",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 67
+    },
+    {
+      "kind": "Toggle",
+      "label": "Use existing homepage background colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 68
+    },
+    {
+      "kind": "Text",
+      "label": "Static background image URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 70
+    },
+    {
+      "kind": "ValueSlider",
+      "label": "Hero overlay opacity",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 74
+    },
+    {
+      "kind": "select",
+      "key": "overlay_placement",
+      "label": "Overlay position",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 75
+    },
+    {
+      "kind": "range",
+      "key": "overlay_width",
+      "label": "Overlay width (%)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 76
+    },
+    {
+      "kind": "range",
+      "key": "background_x",
+      "label": "Background horizontal focal point (%)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 76
+    },
+    {
+      "kind": "range",
+      "key": "background_y",
+      "label": "Background vertical focal point (%)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 76
+    },
+    {
+      "kind": "Toggle",
+      "label": "Show a coloured panel behind the text",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 77
+    },
+    {
+      "kind": "color",
+      "key": "panel_color",
+      "label": "Text panel colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "range",
+      "key": "panel_opacity",
+      "label": "Text panel opacity",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "range",
+      "key": "panel_radius",
+      "label": "Text panel corners (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "range",
+      "key": "panel_padding",
+      "label": "Text panel padding (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "Toggle",
+      "label": "Show foreground image in split/card layouts",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 81
+    },
+    {
+      "kind": "Text",
+      "label": "Foreground image override URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 82
+    },
+    {
+      "kind": "select",
+      "key": "media_fit",
+      "label": "Foreground image fit",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 83
+    },
+    {
+      "kind": "range",
+      "key": "media_height",
+      "label": "Foreground image height (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 83
+    },
+    {
+      "kind": "range",
+      "key": "caption_gap",
+      "label": "Image-to-description gap (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 84
+    },
+    {
+      "kind": "range",
+      "key": "caption_size",
+      "label": "Image description size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 84
+    },
+    {
+      "kind": "select",
+      "key": "caption_weight",
+      "label": "Poppins image description weight",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 85
+    },
+    {
+      "kind": "select",
+      "key": "rotation",
+      "label": "Rotation mode",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 88
+    },
+    {
+      "kind": "select",
+      "key": "animation",
+      "label": "Transition style",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 89
+    },
+    {
+      "kind": "range",
+      "key": "interval_ms",
+      "label": "Time per slide (ms)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 90
+    },
+    {
+      "kind": "range",
+      "key": "transition_ms",
+      "label": "Transition duration (ms)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 90
+    },
+    {
+      "kind": "Toggle",
+      "label": "Pause rotation while hovering the hero",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 91
+    }
+  ],
+  "saveBoundaries": [
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 984,
+      "keys": [
+        "hero_design"
+      ],
+      "label": "Home hero design saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 992,
+      "keys": [
+        "hero_cycles"
+      ],
+      "label": "Hero rotating cycles saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1071,
+      "keys": [
+        "home_sections",
+        "cta_design"
+      ],
+      "label": "Homepage sections and CTA design saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1238,
+      "keys": [
+        "payment_methods",
+        "home_sections"
+      ],
+      "label": "Local payment methods and label saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1319,
+      "keys": [
+        "home_sections"
+      ],
+      "label": "Partners and section heading saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1658,
+      "keys": [
+        "approach_items"
+      ],
+      "label": "How It Works steps saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1711,
+      "keys": [
+        "why_choose_us"
+      ],
+      "label": "Why Choose Us reasons saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1878,
+      "keys": [
+        "service_pages"
+      ],
+      "label": "Service page content saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2279,
+      "keys": [
+        "service_pages"
+      ],
+      "label": "Service page content saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2300,
+      "keys": [
+        "faq_home"
+      ],
+      "label": "Homepage FAQ saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2336,
+      "keys": [
+        "faq_page"
+      ],
+      "label": "Full FAQ page saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2378,
+      "keys": [
+        "navbar_logo",
+        "favicon_icon",
+        "browser_title",
+        "manifest_icon"
+      ],
+      "label": "Brand logos, favicon and browser title saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2428,
+      "keys": [
+        "footer_socials"
+      ],
+      "label": "Footer socials saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2466,
+      "keys": [
+        "contact_hero_design"
+      ],
+      "label": "Contact hero background saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2476,
+      "keys": [
+        "contact_cards"
+      ],
+      "label": "Contact cards saved."
+    }
+  ]
+}

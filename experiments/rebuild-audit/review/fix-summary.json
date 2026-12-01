@@ -1,0 +1,24 @@
+{
+  "baseCommit": "4b5da79a54da5b953200e9730af7e18949886465",
+  "worktree": "/workspace/opus-maintenance-recovery-fix",
+  "branch": "fix/maintenance-stage-isolation-review",
+  "files": [
+    "functions/api/maintenance/tick.ts",
+    "scripts/test-maintenance-stage-isolation.cjs"
+  ],
+  "before": {
+    "passed": 3,
+    "failed": 8,
+    "exit": 1
+  },
+  "after": {
+    "passed": 11,
+    "failed": 0,
+    "exit": 0
+  },
+  "typecheckExit": 0,
+  "reconstructedExit": 0,
+  "productionChanged": false,
+  "pushed": false,
+  "scope": "Per-stage exception isolation only; no purchase retry/refund/financial function changes."
+}

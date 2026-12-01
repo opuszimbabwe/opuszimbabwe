@@ -1,5 +1,19 @@
 # AI handoff — Opus Zimbabwe
 
+## Current assignment — latest owner steering, 1 December 2026
+
+The owner redirected work away from the flyer/cloud-agent automation, saying it is already around 50% complete elsewhere. **Do not rebuild, overwrite or install anything in that existing automation effort without a new request.** Treat its completion figure as owner-reported, not independently audited.
+
+Current work completed here: a read-only admin reconstruction review desk, a source-based inventory/cleanup proposal, independently reproduced mocked domain failure scenarios and a separately tested maintenance-stage exception-isolation patch. Read [ADMIN-RECONSTRUCTION-AUDIT.md](docs/ADMIN-RECONSTRUCTION-AUDIT.md) and [the review desk README](experiments/rebuild-audit/README.md).
+
+- Inventory: 15 source-defined admin sections, 64 conditional hero-control definitions, eight findings. No authenticated live-admin usage/dormancy claim.
+- Domain audit: existing mock suite passed; seven focused scenarios, including two reproduced gaps. No provider/card/live registration proof is implied.
+- Proposed fix: stage-isolation regression 3 pass/8 fail before, 11/11 after; typecheck and reconstructed/workerd checks passed in a separate worktree. Runtime change exists only as a review patch artifact, not as applied main code or a deployment.
+- Review desk: static, no production connection or customer data. Search, current/proposed navigation, evidence, local notes and export work on desktop/mobile. User asked to be told what was happening; commentary clarified the task and no-live-change boundary.
+- No site/admin controls removed, no backend/checkout code applied, no migration, hosting/account change, purchase, message send or source deletion. No public preview was deployed or shared desktop opened. Offer the preview/file without automatically opening it.
+
+Earlier reconstruction and commercial requirements below remain reference material, with the latest service-specific preview clarifications taking precedence over older mixed proposals. Record subsequent decisions and work here without secrets or customer records.
+
 ## Read first: full reconstruction discussion — 1 December 2026 (Africa/Harare)
 
 **Status: requirements discussion.** These are confirmed user requirements, not an implemented redesign or an instruction to publish. Discuss and agree each page and section individually before implementation. The user considers the current site about 15% of the desired result; an earlier separate redesign was rejected as generic. Do not repeat that design or reinstate previously rejected changes.

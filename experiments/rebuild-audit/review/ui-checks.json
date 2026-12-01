@@ -1,0 +1,24 @@
+{
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "viewsChecked": [
+    "summary",
+    "map",
+    "domains",
+    "notes"
+  ],
+  "search": true,
+  "currentNavigationCount": 15,
+  "proposedNavigationCount": 5,
+  "declaredHeroControls": 64,
+  "notesPersist": true,
+  "notesEscapeMarkup": true,
+  "exportSafe": true,
+  "patchDownload": true,
+  "externalRequests": 0,
+  "productionChanges": 0
+}

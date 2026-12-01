@@ -1,0 +1,59 @@
+{
+  "source": "/workspace/scratch/opus-autonomy-research/domain-audit/fix/tick-unpatched.ts",
+  "passed": 3,
+  "failed": 8,
+  "results": [
+    {
+      "name": "missing maintenance secret prevents every stage",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong maintenance bearer prevents every stage",
+      "status": "PASS"
+    },
+    {
+      "name": "healthy tick preserves order, count and existing response schema",
+      "status": "PASS"
+    },
+    {
+      "name": "payment_admin_notifications failure does not suppress other stages",
+      "status": "FAIL",
+      "message": "Each original stage must execute exactly once, in the same order\n+ actual - expected\n\n  [\n    'payment_admin_notifications',\n-   'care',\n-   'client_monitoring',\n-   'order_reconciliation',\n-   'document_jobs',\n-   'whatsapp_dispatch',\n-   'audit_pruning'\n  ]\n"
+    },
+    {
+      "name": "care failure does not suppress other stages",
+      "status": "FAIL",
+      "message": "Each original stage must execute exactly once, in the same order\n+ actual - expected\n\n  [\n    'payment_admin_notifications',\n    'care',\n-   'client_monitoring',\n-   'order_reconciliation',\n-   'document_jobs',\n-   'whatsapp_dispatch',\n-   'audit_pruning'\n  ]\n"
+    },
+    {
+      "name": "client_monitoring failure does not suppress other stages",
+      "status": "FAIL",
+      "message": "Each original stage must execute exactly once, in the same order\n+ actual - expected\n\n  [\n    'payment_admin_notifications',\n    'care',\n    'client_monitoring',\n-   'order_reconciliation',\n-   'document_jobs',\n-   'whatsapp_dispatch',\n-   'audit_pruning'\n  ]\n"
+    },
+    {
+      "name": "order_reconciliation failure does not suppress other stages",
+      "status": "FAIL",
+      "message": "Each original stage must execute exactly once, in the same order\n+ actual - expected\n\n  [\n    'payment_admin_notifications',\n    'care',\n    'client_monitoring',\n    'order_reconciliation',\n-   'document_jobs',\n-   'whatsapp_dispatch',\n-   'audit_pruning'\n  ]\n"
+    },
+    {
+      "name": "document_jobs failure does not suppress other stages",
+      "status": "FAIL",
+      "message": "Each original stage must execute exactly once, in the same order\n+ actual - expected\n\n  [\n    'payment_admin_notifications',\n    'care',\n    'client_monitoring',\n    'order_reconciliation',\n    'document_jobs',\n-   'whatsapp_dispatch',\n-   'audit_pruning'\n  ]\n"
+    },
+    {
+      "name": "whatsapp_dispatch failure does not suppress other stages",
+      "status": "FAIL",
+      "message": "Each original stage must execute exactly once, in the same order\n+ actual - expected\n\n  [\n    'payment_admin_notifications',\n    'care',\n    'client_monitoring',\n    'order_reconciliation',\n    'document_jobs',\n    'whatsapp_dispatch',\n-   'audit_pruning'\n  ]\n"
+    },
+    {
+      "name": "audit_pruning failure does not suppress other stages",
+      "status": "FAIL",
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ undefined\n- [\n-   'audit_pruning'\n- ]\n"
+    },
+    {
+      "name": "multiple failures report fixed ordered labels and retain independent outcomes",
+      "status": "FAIL",
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    'payment_admin_notifications',\n    'care',\n-   'client_monitoring',\n-   'order_reconciliation',\n-   'document_jobs',\n-   'whatsapp_dispatch',\n-   'audit_pruning'\n  ]\n"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "selfContainedHtml": true,
+  "requestsExcludingData": 1,
+  "embeddedPatchExact": true
+}

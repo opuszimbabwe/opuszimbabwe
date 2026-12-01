@@ -1,0 +1,79 @@
+{
+  "title": "Domain registration verification",
+  "sourceCommit": "4b5da79a54da5b953200e9730af7e18949886465",
+  "mode": "isolated mocked providers + in-memory SQLite",
+  "liveVerified": false,
+  "baseline": {
+    "label": "Existing payment-to-registrar regression suite",
+    "status": "PASS",
+    "suiteCount": 1,
+    "log": "baseline-test.log",
+    "coverage": [
+      "Unpaid/pending orders do not register",
+      "Tampered amount/currency rejected",
+      "Legal ownership preserved",
+      "Verified USD payment precedes purchase",
+      "Exact registration payload; renewal off",
+      "Repeated/concurrent polls do not re-purchase",
+      "Ambiguous timeout does not re-purchase",
+      "Supplier price increase holds order",
+      "Duplicate-domain charge prevented",
+      "Background recovery rechecks amount and completes without browser"
+    ]
+  },
+  "focusedScenarios": [
+    {
+      "label": "Fresh payment success with wrong currency",
+      "status": "PASS",
+      "observed": "VERIFICATION_FAILED; no supplier purchase"
+    },
+    {
+      "label": "Domain unavailable after successful payment",
+      "status": "PASS",
+      "observed": "PRICE_CHANGED; no supplier purchase"
+    },
+    {
+      "label": "Forged or unverified success callback",
+      "status": "PASS",
+      "observed": "Wrong key 401; valid-key callback cannot override pending gateway check"
+    },
+    {
+      "label": "Supplier billing rejected and no registration record",
+      "status": "GAP_REPRODUCED",
+      "observed": "Customer paid; order UNCONFIRMED after three later checks; one supplier POST, no re-purchase",
+      "scope": "Synthetic HTTP402 + later404, not verified live provider contract"
+    },
+    {
+      "label": "Payment reversed after registration",
+      "status": "PASS_WITH_BOUNDARY",
+      "observed": "Local payment/order REVERSED, no extra purchase; supplier cancellation/refund not performed"
+    },
+    {
+      "label": "Scheduled worker dispatch to protected tick",
+      "status": "PASS",
+      "observed": "Mock verified POST, no redirects, dummy bearer key; source cron every minute"
+    },
+    {
+      "label": "Earlier care failure before domain recovery",
+      "status": "GAP_REPRODUCED",
+      "observed": "Synthetic missing care project -> tick503; domain reconciliation never reached",
+      "scope": "Conditional resilience defect, not evidence of live missing configuration"
+    }
+  ],
+  "counts": {
+    "existingSuitesPassed": 1,
+    "focusedScenariosExecuted": 7,
+    "focusedPass": 4,
+    "focusedPassWithBoundary": 1,
+    "focusedGapsReproduced": 2,
+    "unexpectedTestFailures": 0
+  },
+  "criticalBoundaries": [
+    "Not live purchase or card-settlement proof",
+    "Actual scheduler activation/secret matching/invocation success unverified",
+    "Status/order GETs may purchase; do not use for read-only live checks",
+    "No automatic Omari funding transfer proven",
+    "Auto-renew false"
+  ],
+  "reportPath": "/workspace/scratch/opus-autonomy-research/domain-audit/REPORT.md"
+}

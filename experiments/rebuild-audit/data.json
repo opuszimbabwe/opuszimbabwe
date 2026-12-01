@@ -1,0 +1,988 @@
+{
+  "title": "Opus rebuild review",
+  "date": "1 December 2026",
+  "sourceCommit": "4b5da79",
+  "sections": [
+    {
+      "id": "hero",
+      "label": "Home Hero Design",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 839,
+      "area": "Website",
+      "action": "Move design tuning",
+      "description": "Move layout, typography and animation tuning out of the routine admin. Keep approved copy and campaign media easy to update."
+    },
+    {
+      "id": "home",
+      "label": "Homepage Sections",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 840,
+      "area": "Website",
+      "action": "Consolidate",
+      "description": "One page editor owns section copy and the final CTA. Preserve saved appearance until the replacement is approved."
+    },
+    {
+      "id": "payments",
+      "label": "Local Payments",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 841,
+      "area": "Finance",
+      "action": "Consolidate",
+      "description": "Keep official logos, but derive advertised availability from the verified payment offering. A visible logo is not proof of payment support."
+    },
+    {
+      "id": "partners",
+      "label": "Trusted Partners",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 842,
+      "area": "Website",
+      "action": "Keep",
+      "description": "Retain real client/provider records with accurate relationship labels. Move their section heading to the page editor."
+    },
+    {
+      "id": "process",
+      "label": "How It Works & Why Us",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 843,
+      "area": "Website",
+      "action": "Consolidate",
+      "description": "Process and benefits are website content, not separate operating departments."
+    },
+    {
+      "id": "transactions",
+      "label": "Customer Payments",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 848,
+      "area": "Finance",
+      "action": "Keep",
+      "description": "Keep verified payment records, receipt controls and reconciliation safeguards. Do not remove them with the design controls."
+    },
+    {
+      "id": "domains",
+      "label": "Domains & Pricing",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 848,
+      "area": "Finance",
+      "action": "Verify",
+      "description": "Retain domain orders and cost policy. Prove registration and supplier billing before claiming unattended fulfilment."
+    },
+    {
+      "id": "care",
+      "label": "Project Care & Reports",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 850,
+      "area": "Work",
+      "action": "Consolidate",
+      "description": "Group monitoring and reports into Work. Preserve technical checks and incident history as a separate underlying function."
+    },
+    {
+      "id": "clientcare",
+      "label": "Customer Care & Automation",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 850,
+      "area": "Work",
+      "action": "Consolidate",
+      "description": "Link customer billing, work records and report delivery to the relevant job. This is not the same workflow as site monitoring."
+    },
+    {
+      "id": "services",
+      "label": "Services (6 Cards)",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 854,
+      "area": "Website",
+      "action": "Consolidate",
+      "description": "One service record owns identity, descriptions, approved media and discoverability. Independent display placements remain intentional."
+    },
+    {
+      "id": "servicepages",
+      "label": "Service Page Content",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 855,
+      "area": "Website",
+      "action": "Consolidate",
+      "description": "Edit a service from one place. Conditional pricing inputs should match the layout that actually renders them."
+    },
+    {
+      "id": "projects",
+      "label": "Live Work (Projects)",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 856,
+      "area": "Work",
+      "action": "Keep",
+      "description": "Keep real project records and approved evidence. Separate operational project data from its public portfolio presentation."
+    },
+    {
+      "id": "pricing",
+      "label": "Pricing & Price Ranges",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 857,
+      "area": "Finance",
+      "action": "Consolidate",
+      "description": "One approved offer catalogue should drive public prices and quotations. Do not invent new figures during UI cleanup."
+    },
+    {
+      "id": "faq",
+      "label": "FAQs (Home & Page)",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 858,
+      "area": "Website",
+      "action": "Keep",
+      "description": "Keep useful customer answers. Identify shared versus page-specific answers instead of deleting both sets."
+    },
+    {
+      "id": "brand",
+      "label": "Brand, Icons & Contact",
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 863,
+      "area": "System",
+      "action": "Consolidate",
+      "description": "One location for verified brand assets and business contact details. Place routine page content in Website."
+    }
+  ],
+  "areas": [
+    {
+      "name": "Work",
+      "description": "Projects, maintenance, incidents and customer reports.",
+      "ids": [
+        "projects",
+        "care",
+        "clientcare"
+      ]
+    },
+    {
+      "name": "Customers",
+      "description": "A proposed customer context: conversations, accepted scope and approvals. No new customer store is implemented.",
+      "ids": []
+    },
+    {
+      "name": "Finance",
+      "description": "Verified payments, domains and the approved offer catalogue.",
+      "ids": [
+        "transactions",
+        "domains",
+        "pricing",
+        "payments"
+      ]
+    },
+    {
+      "name": "Website",
+      "description": "Page copy, services, real work, media and FAQs.",
+      "ids": [
+        "home",
+        "partners",
+        "process",
+        "services",
+        "servicepages",
+        "faq",
+        "hero"
+      ]
+    },
+    {
+      "name": "System",
+      "description": "Verified identity, contacts, access and operational configuration.",
+      "ids": [
+        "brand"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "hero-tuning",
+      "title": "64 hero controls belong outside the daily desk.",
+      "tag": "Design tuning",
+      "priority": "P2",
+      "action": "Move design tuning",
+      "summary": "The source declares 64 labelled hero controls across helper calls and JSX. Many are conditional. They cover geometry, typography, media and motion\u2014not 64 fields visible at once.",
+      "proposal": "Keep a reviewed design system in the rebuilt frontend. Expose campaign copy and approved media to operators; place genuine design changes in a separate review flow. Preserve legacy values for the private archive.",
+      "boundary": "Do not delete stored settings, the hero implementation or the current appearance. Usage/dormancy is not proven by the control count.",
+      "evidence": [
+        {
+          "file": "components/admin/HeroDesignEditor.tsx",
+          "line": 31,
+          "label": "Layout and spacing"
+        },
+        {
+          "file": "components/admin/HeroDesignEditor.tsx",
+          "line": 48,
+          "label": "Typography and buttons"
+        },
+        {
+          "file": "components/admin/HeroDesignEditor.tsx",
+          "line": 87,
+          "label": "Rotation and animation"
+        }
+      ],
+      "sections": [
+        "hero"
+      ]
+    },
+    {
+      "id": "unused-price-range",
+      "title": "Some price fields do not control the displayed price.",
+      "tag": "Conditional input",
+      "priority": "P1",
+      "action": "Consolidate",
+      "summary": "Service Page Content exposes price_range for all service tabs. The public template renders website pricing through PricingSection, and domain/hosting pricing through separate tables. Its price_range headline is used by the other services.",
+      "proposal": "Show only the pricing controls relevant to the selected service. For websites, link directly to the approved packages. For domain pricing, explain the distinction between live registrar quotes and local/manual service information.",
+      "boundary": "This is source-backed rendering behaviour, not a verified walkthrough of the active protected admin. Do not drop price_summary or price_note; those still render for website pages.",
+      "evidence": [
+        {
+          "file": "components/admin/AdminDashboard.tsx",
+          "line": 2007,
+          "label": "Generic price-range editor"
+        },
+        {
+          "file": "components/ServicePageTemplate.tsx",
+          "line": 110,
+          "label": "Website package rendering"
+        },
+        {
+          "file": "components/ServicePageTemplate.tsx",
+          "line": 216,
+          "label": "Other-service price range"
+        }
+      ],
+      "sections": [
+        "servicepages",
+        "pricing"
+      ]
+    },
+    {
+      "id": "domain-pricing",
+      "title": "Editorial domain prices and live quotes need clear ownership.",
+      "tag": "Financial consistency",
+      "priority": "P1",
+      "action": "Consolidate",
+      "summary": "The service page has editable domain-price rows. Actual registrar quotations use supplier cost plus the domain pricing policy. These are separate data paths and can diverge; divergence has not been measured.",
+      "proposal": "Use the verified domain quote source for supported international names. Keep Zimbabwean/manual registration terms explicitly distinct. Label renewal assumptions and quote expiry.",
+      "boundary": "Do not overwrite old prices or apply a new markup. Neither a homepage number nor a logo proves a supplier can register the domain.",
+      "evidence": [
+        {
+          "file": "components/admin/AdminDashboard.tsx",
+          "line": 2030,
+          "label": "Editorial domain-price rows"
+        },
+        {
+          "file": "functions/_lib/domains.ts",
+          "line": 89,
+          "label": "Registrar quotation path"
+        },
+        {
+          "file": "components/admin/DomainManager.tsx",
+          "line": 15,
+          "label": "Supplier-cost markup controls"
+        }
+      ],
+      "sections": [
+        "domains",
+        "servicepages",
+        "pricing"
+      ]
+    },
+    {
+      "id": "payment-logos",
+      "title": "Payment logos should reflect a verified offering.",
+      "tag": "Customer promise",
+      "priority": "P1",
+      "action": "Verify",
+      "summary": "PaymentTrustStrip renders settings.payment_methods filtered by visible. It does not query provider availability in this component. The presentation and gateway capability are therefore separate.",
+      "proposal": "Keep a verified capability record and official assets. Display the supported regional methods accurately, with a clear owner for updates.",
+      "boundary": "Do not assume a particular displayed method is currently wrong. Compare production provider configuration before changing the strip. Preserve the working checkout.",
+      "evidence": [
+        {
+          "file": "components/PaymentTrustStrip.tsx",
+          "line": 7,
+          "label": "Visibility-driven logo list"
+        },
+        {
+          "file": "components/admin/AdminDashboard.tsx",
+          "line": 1230,
+          "label": "Editable payment presentation"
+        }
+      ],
+      "sections": [
+        "payments",
+        "transactions"
+      ]
+    },
+    {
+      "id": "care-functions",
+      "title": "Two care sections do different jobs. Keep the functions.",
+      "tag": "Preserve operations",
+      "priority": "P2",
+      "action": "Keep",
+      "summary": "Project Care & Reports manages checks, incidents and report review. Customer Care & Automation links client orders, verified payments and document delivery. Their names overlap, but their responsibilities are distinct.",
+      "proposal": "Bring them under one Work area, attached to a project, with clear subviews for monitoring, work log, billing and reports.",
+      "boundary": "Do not remove schedulers, billing history, receipts, delivery tracking or incident history just to simplify navigation.",
+      "evidence": [
+        {
+          "file": "components/admin/CareManager.tsx",
+          "line": 6,
+          "label": "Monitoring and incident state"
+        },
+        {
+          "file": "components/admin/ClientCareManager.tsx",
+          "line": 1,
+          "label": "Customer care workflow"
+        },
+        {
+          "file": "components/admin/AdminDashboard.tsx",
+          "line": 850,
+          "label": "Two navigation entries"
+        }
+      ],
+      "sections": [
+        "care",
+        "clientcare"
+      ]
+    },
+    {
+      "id": "shared-save",
+      "title": "Shared page settings have more than one save boundary.",
+      "tag": "Editing ownership",
+      "priority": "P2",
+      "action": "Consolidate",
+      "summary": "Homepage Sections saves home_sections; the Partners section also saves that namespace with its heading. Multiple editors touching a shared object should be reviewed for stale-draft interactions. No lost update was reproduced in this audit.",
+      "proposal": "Give page structure one content owner. Partner records can stay independently editable, with page-heading changes linked to the page editor. Review backend merge/revision handling before implementation.",
+      "boundary": "Shared namespaces are not automatically duplicate fields or proof of data loss. Preserve unrelated drafts and test concurrent editing.",
+      "evidence": [
+        {
+          "file": "components/admin/AdminDashboard.tsx",
+          "line": 1071,
+          "label": "Homepage save boundary"
+        },
+        {
+          "file": "components/admin/AdminDashboard.tsx",
+          "line": 1319,
+          "label": "Partner-heading save boundary"
+        }
+      ],
+      "sections": [
+        "home",
+        "partners"
+      ]
+    },
+    {
+      "id": "placement-independence",
+      "title": "Independent images are not accidental duplicates.",
+      "tag": "Preserve intentional control",
+      "priority": "P2",
+      "action": "Keep",
+      "summary": "Services can use different images for the homepage card, services overview, hero, showcase and supporting illustration. The documented model deliberately separates these placements.",
+      "proposal": "Keep the independent data and correct media ownership. Simplify its presentation into a service editor with clear placement labels.",
+      "boundary": "Do not merge all image fields or make portfolio screenshot edits silently replace service artwork.",
+      "evidence": [
+        {
+          "file": "components/admin/ServicePresentationEditor.tsx",
+          "line": 1,
+          "label": "Independent placement editor"
+        },
+        {
+          "file": "docs/ADMIN-DESIGN-CONTROLS.md",
+          "line": 47,
+          "label": "Placement separation and save behaviour"
+        }
+      ],
+      "sections": [
+        "services",
+        "servicepages",
+        "projects"
+      ]
+    },
+    {
+      "id": "legacy-dormancy",
+      "title": "Dormant is a usage claim. We have not proved it yet.",
+      "tag": "Evidence gate",
+      "priority": "P1",
+      "action": "Verify",
+      "summary": "A static source audit can identify controls and dependencies, but it cannot establish which settings the owner never uses or which conditional tools are operationally essential.",
+      "proposal": "Review the concrete nominees, then capture a private legacy snapshot before any removal. Keep a mapping from old settings to retained, frozen or retired behaviour.",
+      "boundary": "No control has been deleted, no database migrated, no legacy site moved and no replacement admin deployed.",
+      "evidence": [
+        {
+          "file": "AI_HANDOFF.md",
+          "line": 1,
+          "label": "Owner requirements and production boundaries"
+        },
+        {
+          "file": "AGENTS.md",
+          "line": 1,
+          "label": "Continuity and deployment safeguards"
+        }
+      ],
+      "sections": []
+    }
+  ],
+  "heroControls": [
+    {
+      "kind": "select",
+      "key": "layout",
+      "label": "Hero layout",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 32
+    },
+    {
+      "kind": "select",
+      "key": "text_align",
+      "label": "Text alignment",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 33
+    },
+    {
+      "kind": "select",
+      "key": "text_position",
+      "label": "Text position",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 34
+    },
+    {
+      "kind": "select",
+      "key": "vertical_align",
+      "label": "Vertical position",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 35
+    },
+    {
+      "kind": "Toggle",
+      "label": "Use reference responsive gutters",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 36
+    },
+    {
+      "kind": "range",
+      "key": "edge_spacing",
+      "label": "Custom edge-to-content spacing (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 37
+    },
+    {
+      "kind": "range",
+      "key": "frame_width",
+      "label": "Maximum content width (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 38
+    },
+    {
+      "kind": "range",
+      "key": "text_width",
+      "label": "Text column maximum width (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 39
+    },
+    {
+      "kind": "range",
+      "key": "min_height",
+      "label": "Minimum hero height (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 40
+    },
+    {
+      "kind": "range",
+      "key": "padding_top",
+      "label": "Top content padding (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 41
+    },
+    {
+      "kind": "range",
+      "key": "padding_bottom",
+      "label": "Bottom content padding (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 42
+    },
+    {
+      "kind": "range",
+      "key": "card_inset",
+      "label": "Card distance from page edge (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 43
+    },
+    {
+      "kind": "select",
+      "key": "corner_mode",
+      "label": "Hero corner style",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 44
+    },
+    {
+      "kind": "range",
+      "key": "border_radius",
+      "label": "Card corner radius (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 45
+    },
+    {
+      "kind": "range",
+      "key": "top_left_radius",
+      "label": "Top left hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "range",
+      "key": "top_right_radius",
+      "label": "Top right hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "range",
+      "key": "bottom_left_radius",
+      "label": "Bottom left hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "range",
+      "key": "bottom_right_radius",
+      "label": "Bottom right hero corner (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 46
+    },
+    {
+      "kind": "select",
+      "key": "headline_mode",
+      "label": "Headline style",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 49
+    },
+    {
+      "kind": "Text",
+      "label": "Eyebrow",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 50
+    },
+    {
+      "kind": "Text",
+      "label": "Headline override",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 51
+    },
+    {
+      "kind": "Toggle",
+      "label": "Show headline emphasis",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 52
+    },
+    {
+      "kind": "Text",
+      "label": "Headline emphasis override",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 53
+    },
+    {
+      "kind": "Text",
+      "label": "Fixed description override",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 54
+    },
+    {
+      "kind": "range",
+      "key": "heading_size",
+      "label": "Desktop headline size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 55
+    },
+    {
+      "kind": "range",
+      "key": "heading_mobile_size",
+      "label": "Phone headline size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 55
+    },
+    {
+      "kind": "select",
+      "key": "heading_weight",
+      "label": "Poppins headline weight",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 56
+    },
+    {
+      "kind": "range",
+      "key": "body_size",
+      "label": "Desktop description size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 57
+    },
+    {
+      "kind": "range",
+      "key": "body_mobile_size",
+      "label": "Phone description size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 57
+    },
+    {
+      "kind": "color",
+      "key": "heading_color",
+      "label": "Headline colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 58
+    },
+    {
+      "kind": "color",
+      "key": "accent_color",
+      "label": "Headline emphasis colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 58
+    },
+    {
+      "kind": "color",
+      "key": "body_color",
+      "label": "Description colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 58
+    },
+    {
+      "kind": "Text",
+      "label": "Primary button label",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 59
+    },
+    {
+      "kind": "Text",
+      "label": "Primary button URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 60
+    },
+    {
+      "kind": "color",
+      "key": "button_color",
+      "label": "Primary button background",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 61
+    },
+    {
+      "kind": "color",
+      "key": "button_text_color",
+      "label": "Primary button text colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 61
+    },
+    {
+      "kind": "select",
+      "key": "secondary_action",
+      "label": "Secondary button action",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 62
+    },
+    {
+      "kind": "Text",
+      "label": "Secondary button label",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 63
+    },
+    {
+      "kind": "Text",
+      "label": "Secondary button URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 64
+    },
+    {
+      "kind": "select",
+      "key": "background_rotation",
+      "label": "Background image motion",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 67
+    },
+    {
+      "kind": "Toggle",
+      "label": "Use existing homepage background colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 68
+    },
+    {
+      "kind": "Text",
+      "label": "Static background image URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 70
+    },
+    {
+      "kind": "ValueSlider",
+      "label": "Hero overlay opacity",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 74
+    },
+    {
+      "kind": "select",
+      "key": "overlay_placement",
+      "label": "Overlay position",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 75
+    },
+    {
+      "kind": "range",
+      "key": "overlay_width",
+      "label": "Overlay width (%)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 76
+    },
+    {
+      "kind": "range",
+      "key": "background_x",
+      "label": "Background horizontal focal point (%)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 76
+    },
+    {
+      "kind": "range",
+      "key": "background_y",
+      "label": "Background vertical focal point (%)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 76
+    },
+    {
+      "kind": "Toggle",
+      "label": "Show a coloured panel behind the text",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 77
+    },
+    {
+      "kind": "color",
+      "key": "panel_color",
+      "label": "Text panel colour",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "range",
+      "key": "panel_opacity",
+      "label": "Text panel opacity",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "range",
+      "key": "panel_radius",
+      "label": "Text panel corners (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "range",
+      "key": "panel_padding",
+      "label": "Text panel padding (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 78
+    },
+    {
+      "kind": "Toggle",
+      "label": "Show foreground image in split/card layouts",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 81
+    },
+    {
+      "kind": "Text",
+      "label": "Foreground image override URL",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 82
+    },
+    {
+      "kind": "select",
+      "key": "media_fit",
+      "label": "Foreground image fit",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 83
+    },
+    {
+      "kind": "range",
+      "key": "media_height",
+      "label": "Foreground image height (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 83
+    },
+    {
+      "kind": "range",
+      "key": "caption_gap",
+      "label": "Image-to-description gap (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 84
+    },
+    {
+      "kind": "range",
+      "key": "caption_size",
+      "label": "Image description size (px)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 84
+    },
+    {
+      "kind": "select",
+      "key": "caption_weight",
+      "label": "Poppins image description weight",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 85
+    },
+    {
+      "kind": "select",
+      "key": "rotation",
+      "label": "Rotation mode",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 88
+    },
+    {
+      "kind": "select",
+      "key": "animation",
+      "label": "Transition style",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 89
+    },
+    {
+      "kind": "range",
+      "key": "interval_ms",
+      "label": "Time per slide (ms)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 90
+    },
+    {
+      "kind": "range",
+      "key": "transition_ms",
+      "label": "Transition duration (ms)",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 90
+    },
+    {
+      "kind": "Toggle",
+      "label": "Pause rotation while hovering the hero",
+      "file": "components/admin/HeroDesignEditor.tsx",
+      "line": 91
+    }
+  ],
+  "saveBoundaries": [
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 984,
+      "keys": [
+        "hero_design"
+      ],
+      "label": "Home hero design saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 992,
+      "keys": [
+        "hero_cycles"
+      ],
+      "label": "Hero rotating cycles saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1071,
+      "keys": [
+        "home_sections",
+        "cta_design"
+      ],
+      "label": "Homepage sections and CTA design saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1238,
+      "keys": [
+        "payment_methods",
+        "home_sections"
+      ],
+      "label": "Local payment methods and label saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1319,
+      "keys": [
+        "home_sections"
+      ],
+      "label": "Partners and section heading saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1658,
+      "keys": [
+        "approach_items"
+      ],
+      "label": "How It Works steps saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1711,
+      "keys": [
+        "why_choose_us"
+      ],
+      "label": "Why Choose Us reasons saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 1878,
+      "keys": [
+        "service_pages"
+      ],
+      "label": "Service page content saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2279,
+      "keys": [
+        "service_pages"
+      ],
+      "label": "Service page content saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2300,
+      "keys": [
+        "faq_home"
+      ],
+      "label": "Homepage FAQ saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2336,
+      "keys": [
+        "faq_page"
+      ],
+      "label": "Full FAQ page saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2378,
+      "keys": [
+        "navbar_logo",
+        "favicon_icon",
+        "browser_title",
+        "manifest_icon"
+      ],
+      "label": "Brand logos, favicon and browser title saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2428,
+      "keys": [
+        "footer_socials"
+      ],
+      "label": "Footer socials saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2466,
+      "keys": [
+        "contact_hero_design"
+      ],
+      "label": "Contact hero background saved."
+    },
+    {
+      "file": "components/admin/AdminDashboard.tsx",
+      "line": 2476,
+      "keys": [
+        "contact_cards"
+      ],
+      "label": "Contact cards saved."
+    }
+  ],
+  "limits": [
+    "No authenticated production-admin walkthrough was performed.",
+    "Legacy root source can differ from active preserved bundles. Findings explicitly identify their evidence boundary.",
+    "No control deletion, production code change, purchase or customer-data export is part of this prototype."
+  ],
+  "domainEvidence": {
+    "status": "pending-final-report",
+    "baseline": "Existing isolated domain regression suite passed in the independent audit; final narrow probes are still being documented.",
+    "live": "No real end-to-end domain registration has completed, as confirmed by the owner.",
+    "renewal": "Current source specifies auto_renew: false.",
+    "sideEffect": "Live payment/order status reconciliation can trigger a supplier purchase. Never use it as a harmless diagnostic."
+  }
+}
