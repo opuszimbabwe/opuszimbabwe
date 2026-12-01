@@ -119,3 +119,11 @@ Approved negotiation levers: instalments, adjusted delivery dates and discounts 
 The owner approved execution/style learning within rules, with company-wide financial-rule changes needing owner approval. Use natural professional representative language for genuine supervisor escalation without inventing a person, approval or identity. Urgent WhatsApp alerts followed by appropriate future calls are approved in principle, not provisioned.
 
 Automatic follow-ups and native message replies/references are desired. Cadence, purpose, quiet hours, stopping rules and service-window/template handling need agreement. Do not treat a delayed send as proof of non-delivery or send duplicate follow-ups after customer activity. No WhatsApp sending or live commercial changes were performed.
+
+## Subsequent decisions: deposit percentage and one-time preview intent
+
+Larger-company deposits are 50%; small-company jobs should be paid before final handover without a deposit. Typical low-value websites/one-off flyer requests inform classification, but exact eligibility and third-party-cost exclusions remain open. Final links are the default delivery, with files on request after payment; clarify whether editable source is included.
+
+The owner wants a pre-payment preview with one-time access by the intended customer. Do not equate this with deleting the underlying artwork or consuming a token on the first HTTP request. Design identity/session checks and exclude WhatsApp preview/scanner activity; screenshot prevention cannot be guaranteed. Preview expiry and seven-day source cleanup are separate policies.
+
+The accepted quotation follow-up cadence is next business day, then three business days after the first follow-up, then stop without a response. Quiet hours, service-window/template handling and actual account readiness remain unresolved. Customer tone may inform a clarifying question about trust/budget, not an invented wealth classification. Nothing was implemented or sent.
