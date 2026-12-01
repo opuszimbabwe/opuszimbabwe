@@ -111,3 +111,11 @@ The normal response target is approximately **ten seconds**. The previous ten-mi
 The owner approved automatic quotations and acceptance of work **within future approved pricing/service rules**. Prices, discount/margin floors, commitment limits and exception permissions are not yet set. English and voice-note transcription are initial requirements. Politely encourage text/clear audio while accommodating intelligible voice notes and asking about uncertain critical details.
 
 The desired learning system should improve from approved work, feedback and test evidence, with rare owner escalation. Independent reviewers should check evidence and business rules. Company-rule change permissions, actual phone-call versus alert escalation, and what happens while the owner is unavailable remain open. No such functionality has been installed or implemented.
+
+## Subsequent commercial and conversation decisions
+
+Approved negotiation levers: instalments, adjusted delivery dates and discounts within a yet-to-be-agreed minimum. Small companies should not pay deposits; bigger companies should. Classification, percentages and payment due dates remain unresolved. The assistant's earlier universal-deposit proposal is not approved. WhatsApp text may carry quotation and explicit acceptance when a PDF quotation is not wanted; retain the agreed scope, price, dates and payment terms.
+
+The owner approved execution/style learning within rules, with company-wide financial-rule changes needing owner approval. Use natural professional representative language for genuine supervisor escalation without inventing a person, approval or identity. Urgent WhatsApp alerts followed by appropriate future calls are approved in principle, not provisioned.
+
+Automatic follow-ups and native message replies/references are desired. Cadence, purpose, quiet hours, stopping rules and service-window/template handling need agreement. Do not treat a delayed send as proof of non-delivery or send duplicate follow-ups after customer activity. No WhatsApp sending or live commercial changes were performed.

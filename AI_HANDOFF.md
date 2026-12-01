@@ -116,6 +116,21 @@ Recommendations under discussion, **not implementation approval**:
 - Learning mechanisms and authority boundaries remain proposed: approved-work memory and measured feedback can improve routine execution; customer messages must not silently rewrite company prices, refund terms, privileges or records. Distinguish useful process/style learning from granting new commercial permissions. No fine-tuning, provider connection, new messaging, installation or rule changes have been implemented.
 - Next pressing questions should concern negotiation levers and limits, accepting money versus verified scope/capacity, who can change commercial policy, and actual escalation behaviour when the owner is unavailable. Avoid repeating already approved in-scope quotation authority or settled retention questions.
 
+### Negotiation, payments, representative voice and follow-ups — 1 December 2026
+
+Confirmed by the owner in this discussion:
+
+- Allowed negotiation levers are **instalments, adjusted delivery dates and discounts within an agreed minimum**. Reducing scope/splitting into phases was not selected; do not automatically treat every earlier suggested lever as approved. Actual minimums, instalment rules and permissible date changes remain to be defined.
+- **No deposits for small companies; deposits for bigger companies.** Small/big classification, deposit percentage, small-client payment due point, credit exposure and default handling are not yet specified. This supersedes the assistant's proposed universal-deposit gate. Do not silently impose a deposit on small companies or assume all clients receive unlimited post-delivery credit.
+- An approved quotation can be accepted through **WhatsApp text** when the customer does not need a quotation document. Preserve the agreed scope, price, dates, payment schedule and explicit acceptance in the job record; do not require a PDF merely for system convenience. Exact contractual terms still need to be established; no universal legal-enforceability claim is implied.
+- The owner approved automatic improvement of execution/communication within policy, while changes to company-wide pricing rules, refund terms and financial permissions require owner approval. Approved bounded discounts remain distinct from changing the company-wide price floor.
+- Escalation should use professional representative language, such as checking an exception with a real supervisor/owner, rather than telling the customer “human approval required.” Avoid fabricated identities, supervisory decisions or approval. The owner approved urgent WhatsApp alert followed by a call for genuinely urgent unresolved matters in principle; paid call infrastructure, contact routing and concrete urgency rules remain unconfigured. Preserve the blocked decision and continue unrelated work while the owner is unavailable.
+- The user wants automatic **follow-ups and native reply-to-message behaviour**, including referencing earlier conversation details naturally. A paraphrase is not a substitute for the messaging app's actual reply context when a direct reply is appropriate. Resolve which prior message is relevant and retain corrections, quotation versions and customer context.
+
+Open follow-up policy: purposes, timing, quiet hours, maximum unanswered attempts, stop conditions and owner-approved message content. Avoid duplicate or contradictory follow-ups after a customer response, payment, decline or opt-out. Business Platform service-window/template requirements and supported messaging access must be established for the selected route; simulated human typing is not a substitute. No follow-up messages have been sent.
+
+Next financial questions: objective small/big criteria, larger-client deposit percentage, small-client final-payment timing and then bounded follow-up cadence. These are requirements records, not an instruction to change current customer agreements, collect money, publish a rate card or implement messaging now.
+
 ### Visual requirements confirmed by the user
 
 - **Spaciousness is the leading visual concept**, reinforced explicitly by the user on 1 December. Give it priority when comparing design options rather than treating whitespace as incidental styling.
