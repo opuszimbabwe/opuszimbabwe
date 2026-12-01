@@ -4,6 +4,8 @@ Read-only audit, 1 December 2026. No customer payment, purchase, provider billin
 
 ## Evidence and limits
 
+The owner subsequently confirmed that no real customer checkout has completed the full automatic registration flow. This is now explicitly an unvalidated integration, not just missing database evidence. No purchase authorization follows from that clarification.
+
 - The current Cloudflare Pages deployment metadata matches the recorded release `31f91352-df5a-4ba4-845e-fffe4f609bdd`, created 25 November 2026.
 - Repository code links customer payment reconciliation to domain fulfilment. Relevant files: `functions/_lib/payments.ts`, `functions/_lib/domains.ts`, `functions/api/payments/webhook.ts`, `functions/api/payments/status.ts`, `functions/api/domains/orders.ts` and `functions/api/admin/domains.ts`.
 - Existing registrar and gateway mocked regression scripts were identified in `scripts/test-domains.cjs` and `scripts/test-domain-checkout.cjs`; they were not executed during this read-only trace. Their existence is not evidence of actual card settlement or live registration.
