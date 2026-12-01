@@ -95,3 +95,11 @@ Before expanding, measure the pilot: personal review minutes, completed scope, r
 3. Which website type should be the first complete pilot: business brochure site, NGO/church announcement site, or online store?
 
 No source-model choice, cloud topology, account entitlement, paid budget, autonomous sending/release policy, completion date guarantee or exact five-hour service promise has been approved by this proposal.
+
+## Subsequent decisions: WhatsApp and retention
+
+The owner approved internal flyer-source deletion seven days after final approval, with outstanding agreed revisions holding deletion and explicit written closure allowing earlier cleanup. Final PDF/social exports remain re-downloadable, mainly through WhatsApp; their storage/access/retention rules are still to be designed. No cleanup job is implemented.
+
+WhatsApp is the primary channel. Evaluate supported cloud-client and Business Platform routes against the same measurable intake, voice/image handling, response and delivery checks. The owner requests a ten-minute response window and self-correction/cross-checking. Define the timing boundary before calling that target tested. Multi-provider AI inference is one candidate for resilience, not a substitute for durable message capture, sessions, network connectivity, task state and provider delivery confirmation.
+
+The latest conversation remains architectural discussion, not authority to connect an account, install applications, send messages, purchase subscriptions or begin implementation. Required next decisions: first useful response versus completed work; permitted automated quotes/commitments under future approved pricing; communication languages and voice-note scope. Two AI opinions agreeing do not replace actual business evidence or passing acceptance checks.
