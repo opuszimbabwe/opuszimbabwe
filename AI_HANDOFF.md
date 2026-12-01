@@ -45,6 +45,15 @@ Recommendations under discussion, **not implementation approval**:
 - Validate proposed pricing through realistic scenarios and customer evidence; mark unknowns. Published fixed prices, starting prices and custom quotes must match the defined offer. Legal/compliance wording must match applicable obligations and actual operations; do not claim universal legal certification.
 - Next discussion starts with the existing account's actual care/hosting scope, direct costs and delivery/support time, held privately. Later rounds should cover capacity, segments, positioning, willingness to pay, exceptions, terms and scenario testing. No final figures, package limits or discount rules have been approved.
 
+### Operational discovery before pricing — 1 December 2026
+
+- The user explicitly asked the assistant to investigate the existing service rather than ask them to define technical details they do not know. Current care entitlements are not well documented. The user recalls a UI-change allowance, publishing supplied flyers/announcements, basic checks and fixes, with some announcement text assisted by AI. These are recollections, not verified contractual inclusions or approved future limits.
+- Limited read-only inspection of the relevant client repository at `9ad7ec4` confirms Supabase-backed dynamic data and file access. The public homepage responded HTTP 200 and exposed Vercel delivery headers. This does not establish the actual account plan, billing, quotas, complete production parity or correctness of other flows. Client-specific financial details remain outside public Git.
+- The claimed flyer-to-announcement AI was not located in the inspected repository; its application/URL is still needed. Do not claim it is absent from the overall system or already audited.
+- GitHub code history must not be described as a complete backup of live database records, uploaded files, configuration and credentials. No complete restoration test or documented backup procedure was verified during this inspection.
+- Free-tier infrastructure can legitimately support a paid service, but cash cost alone does not define price or delivery obligations. Establish actual ownership/access, provider eligibility/limits, monitoring, data backup, restoration and support responsibilities before offering managed-service guarantees. Do not promise perpetual availability from the fact that a site works today.
+- No change to client scope, fees, accounts, hosting, backups or live workflows has been made. Next questions should identify the actual publishing application, the prior UI change and available support personnel, followed by a documented current-service inventory and carefully scoped future offers. Do not repeat questions asking the user to supply technical facts the assistant can inspect.
+
 ### Visual requirements confirmed by the user
 
 - **Spaciousness is the leading visual concept**, reinforced explicitly by the user on 1 December. Give it priority when comparing design options rather than treating whitespace as incidental styling.
