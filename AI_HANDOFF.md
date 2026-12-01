@@ -25,7 +25,7 @@ Confirmed by the user:
 - The local and international experiences should share the same design. Regional information, prices and payment options should be discoverable through search and understandable to visitors without unnecessarily dividing the customer experience. The final URL structure and a redirect of opuszim.co.zw are not approved.
 - The user reports that Pesepay international payments and Visa/Mastercard are already enabled and ready. Treat this as owner-reported status, not a newly verified settlement or a reason to rebuild payment processing. Stripe and PayPal remain unresolved hopes, not active payment options to advertise.
 - International phone numbers and related communications expansion are a later phase. Do not purchase virtual numbers or set up SMS/CNAM services based on the proposed checklist.
-- Choosing target markets and a sustainable customer/pricing model is a leading business priority. The user is considering a low-price offer around 30, potentially thousands of SMEs/individuals/informal businesses, versus larger corporate projects around 500 or 2000. Currency, billing interval, included scope, target volume and margins need confirmation. There is no evidence of guaranteed demand or 5000 guaranteed paying clients.
+- Choosing target markets and a sustainable customer/pricing model is a leading business priority. The user clarified that the earlier amounts and customer counts were illustrative only: they are not proposed or approved tiers, commitments, forecasts or evidence of guaranteed demand. Build the actual pricing framework through detailed questioning and evidence.
 
 Recommendations under discussion, **not implementation approval**:
 
@@ -33,6 +33,17 @@ Recommendations under discussion, **not implementation approval**:
 - Search engines choose results using multiple signals; do not promise a particular regional result to every searcher. Avoid forced IP-based redirects or hiding regional content behind cookies/JavaScript. Geographic detection may offer a dismissible suggestion, with every version directly accessible.
 - No domain migration or 301 has been performed. Preserve the current public site while domain funding, brand presentation, regional content and a migration plan are discussed. Keep any new preview/legacy archive appropriately private.
 - The assistant's recommended market model (still to be discussed) is to choose a defined primary customer segment and evaluate both scoped recurring services and larger custom projects using acquisition cost, delivery capacity, support load, churn and margins. Remittance percentages or a large target count do not establish paying demand.
+
+### Pricing and integrated service proposition — clarification, 1 December 2026
+
+- The user is establishing a company brand and rejects improvised freelancer-style prices, unplanned discounts and silently extending scope to avoid losing a customer. Do not invent prices or convert examples into a rate card.
+- Core positioning: one accountable company handling a customer's digital needs across design, development, domains, hosting, business email/email hosting, payments/integrations, automation, media and marketing, with ongoing support. Every advertised service needs its own clear scope and detail; a broad capability claim is not an unlimited service promise.
+- The intended commercial direction includes accessibility for the local market and higher-value international work. Exact packages and prices remain unapproved. International payment capability is owner-reported as Pesepay Visa/Mastercard; confirm actual supported local methods rather than advertising every conceivable method.
+- Support is part of the service relationship, with some support included and some chargeable. Define the boundaries explicitly; do not promise unlimited free work or silently add new obligations to existing accounts.
+- The user reports one consistently paying existing account, while other accounts are on hold. Existing negotiated rates are evidence to audit, not a validated public pricing framework. Customer-specific commercial records should remain outside this public Git repository. Do not retroactively alter any existing agreement.
+- Required pricing work: question and document service scope, actual provider and labour costs, capacity, revision limits, support inclusion, third-party charges, billing intervals, discounts and approval floors, change requests, rush work, late payment, pausing/cancellation, renewal, refunds, ownership/handover and relevant tax/contract terms. Define a process for genuinely new or unlisted requests rather than improvising commitments.
+- Validate proposed pricing through realistic scenarios and customer evidence; mark unknowns. Published fixed prices, starting prices and custom quotes must match the defined offer. Legal/compliance wording must match applicable obligations and actual operations; do not claim universal legal certification.
+- Next discussion starts with the existing account's actual care/hosting scope, direct costs and delivery/support time, held privately. Later rounds should cover capacity, segments, positioning, willingness to pay, exceptions, terms and scenario testing. No final figures, package limits or discount rules have been approved.
 
 ### Visual requirements confirmed by the user
 
@@ -51,7 +62,7 @@ Recommendations under discussion, **not implementation approval**:
 Customers should not need to know what an umbrella term such as software development covers. Navigation may group offerings, but specific needs must remain explicitly named and discoverable:
 
 - Website design and development; mobile app development; software development.
-- Domain registration; hosting; cloud services.
+- Domain registration; website hosting; business email and email hosting; cloud services.
 - API integrations, including recognisable needs such as EcoCash/payment integrations.
 - WhatsApp bots; Facebook bots; AI development; AI automation.
 - Graphic design: flyers, banners, logos, branding and business cards, including work for churches, businesses, schools, NGOs and corporate companies.
