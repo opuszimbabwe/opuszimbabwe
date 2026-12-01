@@ -1,5 +1,72 @@
 # AI handoff — Opus Zimbabwe
 
+## Read first: full reconstruction discussion — 1 December 2026 (Africa/Harare)
+
+**Status: requirements discussion.** These are confirmed user requirements, not an implemented redesign or an instruction to publish. Discuss and agree each page and section individually before implementation. The user considers the current site about 15% of the desired result; an earlier separate redesign was rejected as generic. Do not repeat that design or reinstate previously rejected changes.
+
+### Continuity and working method
+
+- Read this handoff and `AGENTS.md` before work. Update this document after meaningful decisions and actions: what the user agreed, what actually changed, checks performed, relevant commits/deployments, limitations and outstanding work. Distinguish proposals, approvals and completed work.
+- Keep credentials, access tokens, customer data and private conversation contents out of Git. Record secret names or configuration status rather than values.
+- This reconstruction discussion does not override the production recovery and checkout safeguards in `AGENTS.md`. No website/admin changes, removals, migrations, archival relocation or deployment have been carried out as part of this discussion.
+
+### Business and customer experience
+
+- Reconstruct Opus Zimbabwe comprehensively: public website, customer journeys and admin. The customer should immediately perceive a professional, established company with advanced design and creative ability, suitable for Zimbabwean and international clients, including US clients.
+- Communicate recognisable customer problems and relevant solutions through copy, real work, composition, interaction and purposeful animation. Establish credibility with verified work and facts. Do not invent clients, results, credentials, statistics or market-leading claims. Being considered the best web designers in Zimbabwe is an ambition, not an established factual claim.
+- Benchmark the quality of Orizon, Apple, Google and Microsoft. Earlier references also include 10Clouds, PayPal, Netflix and Coca-Cola. Study specific techniques; do not copy another brand or assemble an unrelated collection of effects.
+- Opus Zimbabwe remains the subject of this reconstruction. Deolume was previously proposed as a global .com name; its brand relationship and any name switch remain unresolved. Do not assume a standalone Deolume studio or rename the company.
+
+### Visual requirements confirmed by the user
+
+- Strongly spacious layouts: generous whitespace, clear grouping and large enough typography, imagery, controls and click targets. Spacing must remain intentional and responsive rather than becoming empty scroll distance.
+- Bold, predominantly rounded icons from a consistent visual family. Avoid thin, tiny or inconsistent icons. Exact typeface, icon library, spacing tokens and corner scale are not yet selected.
+- Original, distinctive composition and interaction. Avoid generic agency templates, generic AI-looking styling, placeholder copy and public implementation/debug residue.
+- No stock photography or AI-generated images. Use genuine project screenshots, original photography, filmed footage, actual design work and original human-created compositions/motion based on real materials. Do not fabricate finished work or demonstrations. No new hero video has been supplied in this discussion.
+- Motion should explain the work, demonstrate capability or improve navigation. Preserve readability, usable controls, mobile performance and reduced-motion alternatives. The public site can be expressive; the admin should be calm and stable.
+- Design for business effectiveness as well as the owner's preferences. Every page and section must be discussed, assessed and agreed rather than silently repeating a shared generic section pattern.
+
+### Explicit service discovery
+
+Customers should not need to know what an umbrella term such as software development covers. Navigation may group offerings, but specific needs must remain explicitly named and discoverable:
+
+- Website design and development; mobile app development; software development.
+- Domain registration; hosting; cloud services.
+- API integrations, including recognisable needs such as EcoCash/payment integrations.
+- WhatsApp bots; Facebook bots; AI development; AI automation.
+- Graphic design: flyers, banners, logos, branding and business cards, including work for churches, businesses, schools, NGOs and corporate companies.
+- Video editing as a distinct service; video making/production; video advertising.
+- Digital marketing.
+
+Do not hide flyer design, video editing, mobile apps, payment integrations or WhatsApp bots behind broad category labels. The final sitemap, navigation, page content and industry presentation remain to be discussed.
+
+### Admin and preserving the current system
+
+- Audit dormant, redundant and speculative admin sections and controls. Build around genuine operational tasks; reduce clutter and unnecessary UI configuration. Review actual usage and dependencies before removing anything; do not treat infrequent but essential operations as useless.
+- Preserve the complete current website and admin privately before replacement. This is a requirement, not a completed archive. A secret or unindexed subdomain alone is insufficient: plan authenticated owner-restricted access, protection of APIs/assets and alternate hostnames, and appropriate data separation.
+- Agree how the preserved copy will handle live data, payments, webhooks, notifications, background jobs and rollback before activating it. Do not duplicate live side effects or move production traffic during discussion.
+
+### Outstanding discussion
+
+- Exact homepage opening experience and principal enquiry path.
+- Page-by-page sitemap and customer journeys; explicit service and industry detail.
+- Original media inventory and production needs; chosen typography, icon family and visual system.
+- Admin task inventory, retention/removal proposals and dependencies.
+- Private archive/access plan and later migration/deployment plan.
+
+### Access and pending work known on 1 December 2026
+
+- GitHub access is confirmed for `opuszimbabwe/opuszimbabwe`, including read/write/admin permissions. The latest application source inspected before this documentation update was `525242f`. The local original checkout was left on its existing branch; an isolated worktree was used for this documentation.
+- Cloudflare production was read-only verified at deployment `31f91352-df5a-4ba4-845e-fffe4f609bdd`. Automatic Pages deployments and production deployments are disabled. Do not infer current state indefinitely from this dated observation.
+- `opus-zimbabwe-emails.pages.dev` is an existing Pages project. The inspected deployment has only `/index.html` and `/assets/care-lock.png`, with no Functions; it is hosted email content, not a verified template-management application.
+- The two requested email templates are website-care reminder and the user's existing Zoho project quotation. They were prepared in `/workspace/email-workspace/` with a local selector/editor, HTML/text files and a portable JSON bundle. They have NOT been imported into an application or Zoho or published to Cloudflare. The quotation source contains a Zoho loading-spinner reference instead of its developer artwork; original source was preserved and the spinner omitted from the prepared version. A real quotation PDF must be attached when sending. Browser checks do not establish Zoho received-email rendering.
+- The supplied application MCP endpoint is localhost on port 47987 and was unreachable from this Cloud environment. No matching Workspace application or server was found in the visible repository metadata/search or latest main source. Source access and access to the running local application are distinct; do not claim the application is connected.
+- WhatsApp launch preparation targets 0710740387. A Cloudflare database sender record exists for this number, but no cached identity or health verification proves current Meta activation. Profile copy and an existing unchanged logo were prepared locally; no profile was applied, no registration was performed, and no test/broadcast messages were sent. Keep existing contact routing until launch readiness is verified.
+
+Historical sections below describe earlier implementations and may be stale. They are not a mandate to reproduce the old design. Consult the current release records and `AGENTS.md` for production state.
+
+---
+
 _Last checked: 2026-10-17 (UTC)_
 
 ## What is currently in the repository

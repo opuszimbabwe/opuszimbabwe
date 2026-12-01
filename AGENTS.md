@@ -1,3 +1,12 @@
+# AI continuity
+
+- Read `AI_HANDOFF.md` before starting work. Its dated reconstruction requirements
+  record the current discussion and take priority over historical design descriptions.
+- Update `AI_HANDOFF.md` after meaningful decisions or work, recording confirmed scope,
+  actual changes, checks, commits/deployments and outstanding items without secrets.
+- The reconstruction is currently in discussion: agree each page/section before
+  implementation. Preserve the live site and all safeguards below.
+
 # Production source recovery
 
 - Read `production/README.md`, `docs/RECONSTRUCTED-PAGES-FUNCTIONS.md` and
