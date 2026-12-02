@@ -1,5 +1,13 @@
 # AI handoff — Opus Zimbabwe
 
+## Current design steering — 2 December 2026 (Africa/Harare)
+
+The owner rejected both the review-desk visual direction and the subsequent generated homepage concept, rating the latter zero and saying the current site is substantially better. Neither is an approved design. The generated concept relied on oversized black headlines, grey project placeholders and a plain service directory; do not implement or lightly restyle it. The assistant acknowledged that it had not inspected the live references before generating that concept.
+
+Read-only reference inspection has now opened https://www.10clouds.design/, its /visual-design page, https://www.coca-cola.com/xe/en, https://www.netflix.com/zw/ and https://opuszim.co.zw/ in Chromium. Screenshots were captured at the top and two scroll positions. The 10Clouds homepage initially showed a loader; a longer wait was necessary before observing its actual composition. Observations: 10Clouds combines expressive oversized typography, sculptural imagery and purple accents; Visual Design contrasts a near-black hero with lighter sections and distinctive icon shapes; Coca-Cola uses large rounded photographic campaign panels and pill calls to action; Netflix uses its actual entertainment artwork as an immersive backdrop and browsing content. These observations are visual evidence, not completed interaction/motion validation or an instruction to copy their assets.
+
+Confirmed direction remains spacious, visually rich, real-work-led, bright with deliberately contrasting dark sections, authentic logos and purposeful motion. No grey-placeholder concept should be presented as finished art direction. No new UI, font, composition or motion implementation has been approved. Reference screenshots remain local research, not repository assets or Opus portfolio material. Current work is design correction/discussion; do not resume unrelated automation or treat the earlier admin review as the public website direction. No production website, admin, checkout, domain or deployment changes were made.
+
 ## Current assignment — latest owner steering, 1 December 2026
 
 The owner redirected work away from the flyer/cloud-agent automation, saying it is already around 50% complete elsewhere. **Do not rebuild, overwrite or install anything in that existing automation effort without a new request.** Treat its completion figure as owner-reported, not independently audited.
