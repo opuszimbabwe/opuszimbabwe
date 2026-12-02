@@ -1,5 +1,12 @@
 # AI handoff — Opus Zimbabwe
 
+## Current direction and Workspace connection — 2 December 2026 (Africa/Harare)
+
+The owner changed direction: refine the CURRENT website rather than rebuild it. Main issues are navigation, purpose/customer communication and imagery. Generated concepts are discussion only, not instructions to replace the active site. The spacious rounded concept was a useful direction; the owner liked its corners and service icons, requested a background-removed animated hero subject and fuller navigation, then chose current-site refinement. No implementation or publishing is authorized by those mockups alone.
+
+The owner supplied https://opus-workspace-cloud.opuszimbabwe.workers.dev for environment connection. Read-only checks: root redirects to /login; login offers a passkey; /mcp returns 401 without authentication; OAuth discovery advertises authorization-code/refresh-token, PKCE S256 and workspace read/write/admin scopes. Registered `opus-workspace` in the cloud computer's Codex CLI MCP configuration with that HTTPS /mcp endpoint. OAuth login was initiated but is awaiting owner authorization. Registration is CLI configuration, not proof the current chat has dynamically acquired Workspace tools or authenticated access. Never commit OAuth tokens, callback codes or passkeys. The CLI callback uses cloud-local loopback; an owner's local browser cannot directly reach that callback without a supported forwarding flow. No production changes or credentials used/exported.
+
+
 ## Current design steering — 2 December 2026 (Africa/Harare)
 
 The owner rejected both the review-desk visual direction and the subsequent generated homepage concept, rating the latter zero and saying the current site is substantially better. Neither is an approved design. The generated concept relied on oversized black headlines, grey project placeholders and a plain service directory; do not implement or lightly restyle it. The assistant acknowledged that it had not inspected the live references before generating that concept.
